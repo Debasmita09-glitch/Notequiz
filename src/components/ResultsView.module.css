@@ -1,0 +1,200 @@
+.resultsWrapper {
+  width: 100%;
+  max-width: 56rem;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.summaryCard {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.scoreTop {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.scoreFigure {
+  font-size: 2.75rem;
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--color-text);
+  font-variant-numeric: tabular-nums;
+}
+
+.scoreLabel {
+  margin-top: 0.25rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: var(--text-base);
+  font-weight: 600;
+}
+
+.scoreLabelGood {
+  color: var(--color-success);
+}
+
+.scoreLabelReview {
+  color: var(--color-error);
+}
+
+.statsRow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.statItem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.statValue {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-text);
+  font-variant-numeric: tabular-nums;
+}
+
+.statValueCorrect {
+  color: var(--color-success);
+}
+
+.statValueIncorrect {
+  color: var(--color-error);
+}
+
+.statLabel {
+  font-size: var(--text-xs);
+  color: var(--color-muted);
+}
+
+.actionsRow {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.breakdownHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  align-items: flex-start;
+}
+
+.breakdownList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.itemHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+}
+
+.itemStatus {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: var(--text-xs);
+  font-weight: 700;
+}
+
+.itemStatusCorrect {
+  color: var(--color-success);
+}
+
+.itemStatusIncorrect {
+  color: var(--color-error);
+}
+
+.itemPrompt {
+  font-size: 1.0625rem;
+  line-height: 1.45;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 0.85rem;
+  overflow-wrap: anywhere;
+}
+
+.answerLines {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: var(--text-xs);
+  line-height: 1.5;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid var(--color-border);
+  overflow-wrap: anywhere;
+}
+
+.answerRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.answerKey {
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.answerCorrect {
+  color: var(--color-success);
+  font-weight: 600;
+}
+
+.answerWrong {
+  color: var(--color-error);
+  font-weight: 600;
+}
+
+.explanationBlock {
+  margin-top: 0.85rem;
+  font-size: var(--text-xs);
+  line-height: 1.55;
+  color: var(--color-muted);
+  overflow-wrap: anywhere;
+}
+
+.explanationLabel {
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+@media (min-width: 40rem) {
+  .scoreTop {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .actionsRow {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .breakdownHeader {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}

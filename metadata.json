@@ -1,0 +1,6 @@
+{
+  "name": "Personal Quiz Generator",
+  "description": "Turn pasted study notes into editable multiple-choice practice quizzes with explanations, progress tracking, and local saving.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
