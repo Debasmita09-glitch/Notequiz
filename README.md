@@ -1,7 +1,7 @@
 # Personal Quiz Generator
 
 Turn pasted study notes into editable multiple-choice practice quizzes with explanations, progress tracking, missed-question retries, and browser-based saving.
-
+URL:https://github.com/Debasmita09-glitch/Notequiz.git
 ## Features
 
 - Paste study notes, enter a quiz title, choose 5, 10, or 15 questions, and select Easy, Medium, or Hard difficulty.
